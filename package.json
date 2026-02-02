@@ -1,0 +1,27 @@
+{
+  "name": "belajar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:allure": "npx playwright test",
+    "allure:clean": "rimraf allure-results allure-report",
+    "allure:gen": "npx allure generate .\\allure-results -o .\\allure-report",
+    "allure:show": "start .\\allure-report\\index.html",
+    "test:allure:file": "rimraf allure-results allure-report && npx playwright test && npx allure generate .\\allure-results -o .\\allure-report && start .\\allure-report\\index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "allure-playwright": "^3.4.4",
+    "http-server": "^14.1.1",
+    "rimraf": "^6.1.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
